@@ -1,0 +1,44 @@
+# Hi, I'm Twesige Pream Queen 👋
+
+## Software Developer
+
+I'm a passionate software developer from Uganda who enjoys building web and mobile applications that solve real-world problems.
+
+### 🚀 About Me
+
+* 🔭 Currently working on software solutions and mobile applications
+* 🌱 Continuously learning modern technologies and best practices
+* 💻 Interested in Web Development, Mobile Development, and Backend Systems
+* 🤝 Open to collaboration on exciting projects
+* 🎯 Passionate about creating impactful digital solutions
+
+### 🛠️ Tech Stack
+
+* JavaScript
+* React
+* React Native
+* Node.js
+* HTML
+* CSS
+* Git & GitHub
+* MySQL
+
+### 📂 Featured Projects
+
+#### MWF Ltd
+
+A business management solution developed for Mayondo Wood and Furniture Ltd.
+
+#### Project Eki
+
+Contributed to frontend and mobile application development.
+
+### 📫 Connect With Me
+
+* Email: [preamqueentwesige@gmail.com](mailto:preamqueentwesige@gmail.com)
+* LinkedIn: [www.linkedin.com/in/preamtwesige-79060b](http://www.linkedin.com/in/preamtwesige-79060b)
+* GitHub: github.com/Pream-1212
+
+### ⚡ Fun Fact
+
+I enjoy turning ideas into software solutions that make people's work easier and more efficient.

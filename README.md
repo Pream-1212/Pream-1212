@@ -28,16 +28,18 @@ I'm a passionate software developer from Uganda who enjoys building web and mobi
 #### MWF Ltd
 
 A business management solution developed for Mayondo Wood and Furniture Ltd.
+🔗 Live Demo: https://work-a2b8.onrender.com/ 
 
 #### Project Eki
 
 Contributed to frontend and mobile application development.
+🔗 Website: https://www.joineki.com/  
 
 ### 📫 Connect With Me
 
 * Email: [preamqueentwesige@gmail.com](mailto:preamqueentwesige@gmail.com)
 * LinkedIn: [www.linkedin.com/in/preamtwesige-79060b](http://www.linkedin.com/in/preamtwesige-79060b)
-* GitHub: github.com/Pream-1212
+*💻 GitHub: [Pream-1212](https://github.com/Pream-1212) 
 
 ### ⚡ Fun Fact
 

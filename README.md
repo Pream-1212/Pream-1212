@@ -38,7 +38,7 @@ Contributed to frontend and mobile application development.
 ### 📫 Connect With Me
 
 * Email: [preamqueentwesige@gmail.com](mailto:preamqueentwesige@gmail.com)
-* LinkedIn: [www.linkedin.com/in/preamtwesige-79060b](http://www.linkedin.com/in/preamtwesige-79060b)
+*LinkedIn: [https://www.linkedin.com/in/pream-twesige-79060b38b/](https://www.linkedin.com/in/pream-twesige-79060b38b/)
 *💻 GitHub: [Pream-1212](https://github.com/Pream-1212) 
 
 ### ⚡ Fun Fact
